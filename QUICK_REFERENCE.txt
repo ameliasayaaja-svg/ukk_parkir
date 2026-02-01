@@ -1,0 +1,68 @@
+📋 QUICK REFERENCE - Admin & Owner Credentials
+
+╔════════════════════════════════════════════════════════════════╗
+║           🅿️  PARKIR APPLICATION - LOGIN CREDENTIALS          ║
+╚════════════════════════════════════════════════════════════════╝
+
+ROLE 1: ADMIN (👨‍💼)
+├─ URL: http://localhost:3000/admin
+├─ Username: admin
+├─ Password: admin123
+└─ Access: Full system control
+   • Dashboard dengan statistik lengkap
+   • Kelola pengguna (CRUD)
+   • Kelola tarif parkir
+   • Lihat laporan lengkap
+
+ROLE 2: OWNER (👑)
+├─ URL: http://localhost:3000/owner
+├─ Username: owner
+├─ Password: owner123
+└─ Access: Business management
+   • Dashboard bisnis
+   • Statistik keseluruhan
+   • Chart pendapatan bulanan
+   • Kelola pengguna & tarif
+
+ROLE 3: PETUGAS (👷)
+├─ URL: http://localhost:3000/petugas
+├─ Username: petugas
+├─ Password: petugas123
+└─ Access: Daily operations
+   • Dashboard harian
+   • Catat kendaraan masuk
+   • Catat kendaraan keluar
+   • Lihat statistik hari ini
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 QUICK START:
+
+1. Terminal 1 - Start Backend:
+   cd backend
+   npm start
+
+2. Terminal 2 - Start Frontend:
+   cd parking-frontend
+   npm run dev
+
+3. Open Browser:
+   http://localhost:3000
+
+4. Login dengan credentials di atas
+
+═══════════════════════════════════════════════════════════════════
+
+🔍 VERIFY SETUP:
+
+cd backend
+node verify-users.js
+
+═══════════════════════════════════════════════════════════════════
+
+📚 DOCUMENTATION:
+• [ADMIN_OWNER_SETUP.md] - Setup guide lengkap
+• [SETUP_USERS.md] - Detail user credentials
+• [README_ADMIN_OWNER.md] - Ringkasan setup
+
+═══════════════════════════════════════════════════════════════════

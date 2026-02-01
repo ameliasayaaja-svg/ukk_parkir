@@ -1,0 +1,300 @@
+/* Bootstrap Custom Styles */
+
+:root {
+  /* Primary changed from blue to gray */
+  --bs-primary: #6b7280; /* gray */
+  --bs-success: #6b7280;
+  --bs-danger: #9ca3af;
+  --bs-warning: #d1d5db;
+  --bs-info: #3b82f6;
+  --background: #ffffff;
+  --foreground: #374151;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #f1f5f9;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f4f6;
+  color: var(--foreground);
+}
+
+/* Cards */
+.card {
+  transition: all 0.3s ease;
+  border: none;
+  border-radius: 1rem;
+}
+
+.card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+  transform: translateY(-2px);
+}
+
+/* Tables */
+.table thead {
+  background-color: #e5e7eb;
+  border-bottom: 2px solid #d1d5db;
+}
+
+.table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+/* Badges */
+.badge {
+  padding: 0.5rem 0.75rem;
+  font-weight: 600;
+}
+
+/* Progress Bar */
+.progress {
+  border-radius: 10px;
+  background-color: #e9ecef;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Nav Tabs */
+.nav-tabs {
+  border-bottom: 3px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-tabs .nav-link {
+  border: none;
+  border-radius: 10px 10px 0 0;
+  transition: all 0.3s ease;
+}
+
+.nav-tabs .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-tabs .nav-link.active {
+  border: none;
+  background-color: white !important;
+}
+
+/* Alerts */
+.alert {
+  border-radius: 1rem;
+  border: none;
+}
+
+/* Form Controls */
+.form-control,
+.form-select {
+  border-radius: 0.5rem;
+  border: 2px solid #dee2e6;
+  transition: all 0.2s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Utility Classes */
+.text-white-50 {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.bg-opacity-10 {
+  opacity: 0.1;
+}
+
+.rounded-3 {
+  border-radius: 1.5rem !important;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card,
+.btn,
+.badge {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem !important;
+  }
+
+  h2 {
+    font-size: 1.5rem !important;
+  }
+
+  .fs-5 {
+    font-size: 0.9rem !important;
+  }
+}
+
+/* Responsive buttons */
+/* Make buttons adapt to screen size and become full-width on small screens */
+.btn {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.95rem;
+}
+
+.btn-sm {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+.btn-lg {
+  padding: 0.85rem 1.1rem;
+  font-size: 1.05rem;
+}
+
+/* Small devices: stack and stretch buttons to full width */
+@media (max-width: 576px) {
+  .btn,
+  button,
+  input[type="button"],
+  input[type="submit"] {
+    width: 100% !important;
+    display: block;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Sidebar buttons should span full width on small screens */
+  .sidebar .btn,
+  .sidebar .nav-link {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Modal footer buttons: stack vertically on small screens */
+  .modal-footer .btn {
+    width: 100% !important;
+    margin-bottom: 0.5rem;
+  }
+
+  /* Improve touch target and active states for all buttons */
+  .btn {
+    min-height: 44px; /* Minimum touch target */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+
+  /* Icon-only buttons should keep a comfortable touch area */
+  .btn-icon {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Button groups should wrap on small screens */
+  .btn-group {
+    display: inline-flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  /* Make grouped buttons full-width on small screens */
+  @media (max-width: 576px) {
+    .btn-group .btn {
+      flex: 1 1 100%;
+    }
+  }
+
+  /* Active and focus states for accessibility */
+  .btn:active {
+    transform: translateY(0);
+    box-shadow: none;
+  }
+
+  .btn:focus-visible {
+    outline: 3px solid rgba(59,130,246,0.25);
+    outline-offset: 2px;
+  }
+
+  /* Make close buttons a bit larger on small screens for easier tapping */
+  .btn-close {
+    padding: 0.25rem;
+    border-radius: 0.5rem;
+  }
+
+  @media (max-width: 576px) {
+    .btn-close {
+      padding: 0.5rem;
+    }
+  }
+}
+
+/* Sidebar styles */
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+  background-color: var(--bs-primary) !important; /* ensure sidebar uses primary (now gray) */
+}
+
+.sidebar .nav-link {
+  color: rgba(255,255,255,0.95);
+  padding: 0.5rem 0.75rem;
+}
+
+.sidebar .nav-link.active {
+  background-color: rgba(255,255,255,0.12);
+  border-radius: 0.375rem;
+}
+
+/* Make sidebar top on small screens */
+@media (max-width: 991.98px) {
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    position: relative;
+  }
+
+  .d-flex > .sidebar + main {
+    padding-top: 0.75rem;
+  }
+}
